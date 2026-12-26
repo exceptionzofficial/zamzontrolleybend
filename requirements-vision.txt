@@ -1,0 +1,8 @@
+# Optional commercial-safe vision & Jetson hardware dependencies
+# All Apache-2.0, MIT, or BSD-3-Clause licensed (NO AGPL/GPL packages)
+opencv-python-headless>=4.10.0,<5.0.0
+onnxruntime>=1.19.0,<2.0.0
+bleak>=0.22.3,<1.0.0
+pyserial>=3.5,<4.0
+# Install on Linux/Jetson only for dedicated USB HID barcode capture:
+# evdev>=1.7.1,<2.0.0
